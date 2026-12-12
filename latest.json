@@ -1,13 +1,13 @@
 {
-  "version": "3.0.6",
-  "release_notes": "新增安卓投屏，新增本地浏览器",
-  "published_at": "2026-10-11T18:20:14Z",
+  "version": "3.0.7",
+  "release_notes": "优化安卓投屏操作",
+  "published_at": "2026-12-12T01:32:07Z",
   "mandatory": false,
   "platforms": {
     "windows-x64": {
-      "installer_url": "https://github.com/wandan88/wangdan/releases/download/3/xunjie-3.0.6-setup.exe",
-      "size": 133341555,
-      "sha256": "336E87F4447F551B2CD534A3F719C98C61F558D4E20AED50A0075A76F49BCC27"
+      "installer_url": "https://github.com/wandan88/wangdan/releases/download/3/xunjie-3.0.7-setup.exe",
+      "size": 133957609,
+      "sha256": "A636D8F2B80872D3F11CCEDB64F982CF512C6C8C2ADEE8432D21A1D5C6AFB95E"
     }
   }
 }
